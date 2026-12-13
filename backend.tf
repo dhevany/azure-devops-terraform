@@ -1,7 +1,4 @@
-terraform {
-  backend "azurerm" {
-    storage_account_name = "dhevan001"
-    container_name       = "tfstate"
-    key                  = "banking/terraform.tfstate"
-  }
+resource "azurerm_resource_group" "example" {
+  name     = "example"
+  location = "West Europe"
 }
